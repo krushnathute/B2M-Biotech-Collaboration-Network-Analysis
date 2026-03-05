@@ -1,7 +1,5 @@
 # B2M-Biotech-Collaboration-Network-Analysis
 
-# B2M Biotech Collaboration Network Analysis
-
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
 [![NetworkX](https://img.shields.io/badge/NetworkX-2.8%2B-orange)](https://networkx.org/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
